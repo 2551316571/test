@@ -1,0 +1,14 @@
+testfile.txt
+  h_f1f2722480a849 1-1000
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "97fe9815c2d0a97deee6b2365302498bf171c559",
+  "prompts": {},
+  "humans": {
+    "h_f1f2722480a849": {
+      "author": "luca.li <luca.li@test.com>"
+    }
+  }
+}
